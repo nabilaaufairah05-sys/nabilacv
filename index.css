@@ -1,0 +1,66 @@
+body {
+    font-family: arial, sans-serif;
+    line-height: 1.6;
+    margin: 40px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 2px solid #333;
+    border-radius: 10px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.judul-cv {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1.nama {
+    border-bottom: none;
+    margin-bottom: 5px;
+}
+
+.profesi {
+    font-weight: bold;
+    color: #333;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+h1 {
+    color: #2c3e50;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+.profil-info p {
+    margin: 4px 0;
+}
+
+ul {
+    margin: 10px 0 20px 20px;
+    padding: 0;
+}
+
+li:hover {
+    background-color: #ecf0f1;
+    padding-left: 5px;
+    transition: 0.3s;
+}
+
+p {
+    margin: 8px 0;
+}
+
+.position {
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
